@@ -19,7 +19,7 @@
             "open_issues": 60,
             "owner": "GyulyVGC",
             "repo": "sniffnet",
-            "stars": 43435,
+            "stars": 43467,
             "topics": [
               "app",
               "application",
@@ -61,7 +61,7 @@
             "open_issues": 614,
             "owner": "0x192",
             "repo": "universal-android-debloater",
-            "stars": 20510,
+            "stars": 20516,
             "topics": [
               "adb",
               "android",
@@ -87,7 +87,7 @@
             "open_issues": 4,
             "owner": "veloren",
             "repo": "veloren",
-            "stars": 7728,
+            "stars": 7730,
             "topics": [
               "3d",
               "cube",
@@ -120,7 +120,7 @@
             "open_issues": 67,
             "owner": "mtkennerly",
             "repo": "ludusavi",
-            "stars": 6636,
+            "stars": 6641,
             "topics": [
               "backup",
               "cli",
@@ -149,11 +149,11 @@
             "id": 481230318,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T03:34:57Z",
-            "open_issues": 286,
+            "last_commit": "2026-12-02T06:22:50Z",
+            "open_issues": 283,
             "owner": "squidowl",
             "repo": "halloy",
-            "stars": 4655,
+            "stars": 4657,
             "topics": [
               "iced",
               "irc",
@@ -204,7 +204,7 @@
             "open_issues": 25,
             "owner": "rnd-ash",
             "repo": "OpenVehicleDiag",
-            "stars": 1042,
+            "stars": 1044,
             "topics": [
               "daimler",
               "diagnostics",
@@ -245,7 +245,7 @@
             "open_issues": 41,
             "owner": "ajour",
             "repo": "ajour",
-            "stars": 1005,
+            "stars": 1006,
             "topics": [
               "addon",
               "addon-managers",
@@ -269,8 +269,8 @@
             "id": 438790077,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T20:45:47Z",
-            "open_issues": 1126,
+            "last_commit": "2026-12-01T22:55:17Z",
+            "open_issues": 1127,
             "owner": "pop-os",
             "repo": "cosmic-comp",
             "stars": 846,
@@ -376,10 +376,10 @@
             "language": "Rust",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-30T09:45:48Z",
-            "open_issues": 345,
+            "open_issues": 346,
             "owner": "wizardsardine",
             "repo": "liana",
-            "stars": 474,
+            "stars": 473,
             "topics": [
               "bitcoin",
               "miniscript",
@@ -405,7 +405,7 @@
             "open_issues": 6,
             "owner": "unobserved-io",
             "repo": "Furtherance",
-            "stars": 395,
+            "stars": 396,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:49.588Z"
@@ -473,7 +473,7 @@
             "language": "Rust",
             "license": "GPL-3.0",
             "last_commit": "2026-11-30T20:45:27Z",
-            "open_issues": 394,
+            "open_issues": 396,
             "owner": "pop-os",
             "repo": "cosmic-applets",
             "stars": 317,
@@ -493,7 +493,7 @@
             "id": 236050194,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T19:43:58Z",
+            "last_commit": "2026-12-02T09:49:58Z",
             "open_issues": 50,
             "owner": "veloren",
             "repo": "airshipper",
@@ -519,8 +519,8 @@
             "id": 442204350,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T18:21:55Z",
-            "open_issues": 557,
+            "last_commit": "2026-12-01T23:11:53Z",
+            "open_issues": 555,
             "owner": "pop-os",
             "repo": "cosmic-settings",
             "stars": 259,
@@ -544,7 +544,7 @@
             "open_issues": 30,
             "owner": "WootingKb",
             "repo": "wooting-analog-sdk",
-            "stars": 235,
+            "stars": 236,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:49.588Z"
@@ -565,7 +565,7 @@
             "open_issues": 12,
             "owner": "brianch",
             "repo": "offline-chess-puzzles",
-            "stars": 232,
+            "stars": 233,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:49.588Z"
@@ -1206,8 +1206,8 @@
             "id": 316249229,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-25T04:15:13Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-02T00:13:25Z",
+            "open_issues": 16,
             "owner": "iced-rs",
             "repo": "iced_aw",
             "stars": 693,
@@ -1408,7 +1408,7 @@
             "id": 1115302785,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-15T15:13:56Z",
+            "last_commit": "2026-12-02T08:48:28Z",
             "open_issues": 0,
             "owner": "mtkennerly",
             "repo": "iced-moving-picture",
@@ -1474,7 +1474,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:38:17.713Z",
+    "last_updated": "2026-12-02T12:24:26.918Z",
     "original_repository_info": {
       "archived": true,
       "description": "A curated list of custom widgets, example projects, integrations, and resources made with/for iced",
